@@ -38,7 +38,7 @@ const Hero = () => {
           
           {/* Name */}
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-4 animate-fade-in" style={{ animationDelay: "0.2s" }}>
-            Hi, I'm <span className="text-gradient glow-text">Alex Chen</span>
+            Hi, I'm <span className="text-gradient glow-text">Brian Mullin</span>
           </h1>
           
           {/* Title with Typing Effect */}
@@ -51,14 +51,14 @@ const Hero = () => {
           
           {/* Description */}
           <p className="text-lg md:text-xl text-muted-foreground max-w-xl mx-auto mb-8 animate-fade-in" style={{ animationDelay: "0.6s" }}>
-            Recent CS graduate passionate about building clean, efficient, and user-friendly applications. 
-            Turning coffee into code, one project at a time.
+            An expericenced Software Engineer that is passionate about building clean, efficient, and user-friendly applications. 
+            Helping others succeed is the key to personal success.
           </p>
           
           {/* Social Links */}
           <div className="flex items-center justify-center gap-4 mb-12 animate-fade-in" style={{ animationDelay: "0.8s" }}>
             <a
-              href="https://github.com"
+              href="https://github.com/Bmullzz"
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 rounded-lg bg-secondary hover:bg-secondary/80 text-foreground transition-all hover:scale-110"
@@ -67,7 +67,7 @@ const Hero = () => {
               <Github size={24} />
             </a>
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/b-mullin-dev/"
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 rounded-lg bg-secondary hover:bg-secondary/80 text-foreground transition-all hover:scale-110"
@@ -76,7 +76,7 @@ const Hero = () => {
               <Linkedin size={24} />
             </a>
             <a
-              href="mailto:alex@example.com"
+              href="mailto:brian@zipcodewilmington.com"
               className="p-3 rounded-lg bg-secondary hover:bg-secondary/80 text-foreground transition-all hover:scale-110"
               aria-label="Email"
             >

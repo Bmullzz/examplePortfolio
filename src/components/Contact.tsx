@@ -19,19 +19,19 @@ const Contact = () => {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-6 mb-12">
             <div className="flex items-center gap-2 text-muted-foreground">
               <Mail size={20} className="text-primary" />
-              <a href="mailto:alex.chen@email.com" className="hover:text-foreground transition-colors">
-                alex.chen@email.com
+              <a href="mailto:brian@zipcodewilmington.com" className="hover:text-foreground transition-colors">
+                brian@zipcodewilmington.com
               </a>
             </div>
             <div className="flex items-center gap-2 text-muted-foreground">
               <MapPin size={20} className="text-primary" />
-              <span>San Francisco, CA</span>
+              <span>Wilmington, DE</span>
             </div>
           </div>
 
           {/* CTA Button */}
           <a
-            href="mailto:alex.chen@email.com"
+            href="brian@zipcodewilmington.com"
             className="inline-flex items-center gap-2 px-8 py-4 bg-primary text-primary-foreground font-semibold rounded-lg hover:bg-primary/90 transition-all glow text-lg"
           >
             <Mail size={20} />
@@ -43,7 +43,7 @@ const Contact = () => {
             <p className="text-sm text-muted-foreground mb-6">Find me on the web</p>
             <div className="flex items-center justify-center gap-6">
               <a
-                href="https://github.com"
+                href="https://github.com/bmullzz"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 rounded-lg bg-card border border-border hover:border-primary/50 text-muted-foreground hover:text-foreground transition-all hover:scale-110"
@@ -52,7 +52,7 @@ const Contact = () => {
                 <Github size={24} />
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/b-mullin-dev/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-3 rounded-lg bg-card border border-border hover:border-primary/50 text-muted-foreground hover:text-foreground transition-all hover:scale-110"

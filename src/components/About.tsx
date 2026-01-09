@@ -40,25 +40,21 @@ const About = () => {
           <div className="space-y-6">
             <div className="p-6 bg-card rounded-xl border border-border card-hover">
               <p className="text-lg text-muted-foreground leading-relaxed">
-                I'm a <span className="text-foreground font-medium">Computer Science graduate</span> from 
-                State University with a passion for full-stack development. During my studies, I fell in 
-                love with building web applications that solve real-world problems.
+                I'm an <span className="text-foreground font-medium">Experienced Software Engineer</span> from 
+                Wilmington, DE with a passion for full-stack development. I graduated from Zip Code Wilmington in 2017 and have previously worked at Barclay's and J.P. Morgan Chase. I am currently employed at Zip Code Wilmington.
               </p>
             </div>
             
             <div className="p-6 bg-card rounded-xl border border-border card-hover">
               <p className="text-lg text-muted-foreground leading-relaxed">
-                I've completed <span className="text-foreground font-medium">3 internships</span> where I 
-                worked on everything from React frontends to Python backends. I'm particularly excited 
-                about <span className="text-primary">modern JavaScript frameworks</span> and building 
-                responsive, accessible user interfaces.
+                I have <span className="text-foreground font-medium">9 years of experience</span> working with Java, Spring, Solidity, and many other related technologies. I am particularly passionate
+                about <span className="text-primary">smart contract development</span> and helping others to get started in their careers.
               </p>
             </div>
             
             <div className="p-6 bg-card rounded-xl border border-border card-hover">
               <p className="text-lg text-muted-foreground leading-relaxed">
-                When I'm not coding, you'll find me contributing to open source projects, 
-                exploring new technologies, or writing technical blog posts to share what I've learned.
+                When I'm not coding, you'll find me building relationships, meeting with interns, and learning more about areas that interest me.
               </p>
             </div>
           </div>
